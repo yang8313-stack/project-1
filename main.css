@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+h2, h3, h4, h5, h6 {
+    font-size: 1em;
+    font-weight: normal;
+}
+a {
+    color: black;
+    text-decoration: none;
+}
+img {
+    width: 100;
+}
+header {
+    text-align: center;
+}
+/* END OF RESET */
+
+body {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0px auto;
+    background-color: rgb(245, 230, 232);
+}
+h1 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 3em;
+    color: rgb(241, 151, 188);
+    text-align: center;
+    margin: 16px 0px 16px 0px;
+}
+h3 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    text-align: center;
+    margin: 16px 0px 16px 0px;
+}
+
+/* NAVIGATION */
+
+nav {
+    text-align: right;
+    border-bottom: 1px solid black;
+}
+nav a, nav p {
+    margin-left: 12px;
+    text-decoration: solid;
+}
+nav p {
+    display: inline;
+    color: #999;
+}
+nav a:hover {
+    color: indianred;
+}
+
+/* MAIN */
+main {
+    background-color: white;
+    padding-bottom: 12px;
+    border-radius: 24px;
+    overflow: hidden;
+}
+main p {
+    margin: 10px 20px 20px 0px;
+    text-align: justify;
+    margin-bottom: 50px;
+}
+
+/* FOOTER */
+footer {
+    border-top: 1px solid black;
+    margin-top: 12px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;
+}
+footer img {
+    height: 30px;
+    width: 30px;
+    margin-left: 12px;
+}
+
+/* ITEMS */
+.card {
+    box-shadow: 0 5px 10px 0 rgba(102, 47, 47, 0.2);
+    transition: 0.3s;
+    width: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-start;
+    margin: 0 auto;
+    padding: 0 auto;
+    box-sizing: border-box;
+    border: 8px solid rgb(241, 212, 212);
+    border-radius: 6px;
+    overflow: hidden;
+    flex: 0 1 300px;
+} 
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 16px 0;
+}
+.card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+.container {
+    padding: 2px 16px;   
+}
+.card img {
+    border-radius: 6px 6px 0 0;
+}
+.button {
+    text-decoration: underline;
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 4px 2px;
+    border-radius: 2px;
+    background-color: rgb(241, 151, 188);
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+.hero {
+    background-image: url(images/Yubisaki_to_RenRen.jpg);
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: 0 -300px;
+    line-height: 40vh;
+
+}
